@@ -66,7 +66,7 @@ function NavOne() {
                 <div className="container clearfix">
                     <div className="logo-box clearfix">
                         <Link href="/" className="navbar-brand">
-                            <h1>GÜLNUR KALICI MAKYAJ
+                            <h1>GÜLNUR <br/>KALICI MAKYAJ
                             </h1>
                         </Link>
 
