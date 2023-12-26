@@ -13,7 +13,7 @@ export default function Header() {
                         <a target="_blank" href="https://www.instagram.com/babegpm/">Instagram</a>
                     </div>
                     <div className="topbar-one__right">
-                        <a href="https://www.facebook.com/babegpm">Facebook</a>
+                        <a target="_blank" href="https://www.facebook.com/babegpm">Facebook</a>
                     </div>
                 </div>
             </div>
