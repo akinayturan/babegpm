@@ -1,7 +1,7 @@
-import '../assets/style.scss'
+import './globals.scss'
 import Layout from '@/layout/Layout'
 import React from 'react'
-import {Poppins} from 'next/font/google'
+import {Poppins, Playfair_Display} from 'next/font/google'
 
 import Favicon from '@/assets/favi/favicon.ico'
 import Favicon192x192 from '@/assets/favi/android-icon-192x192.png'
@@ -20,15 +20,17 @@ import AppleIcon180x180 from '@/assets/favi/apple-icon-180x180.png'
 import MsIcon144x144 from '@/assets/favi/ms-icon-144x144.png'
 
 export const metadata = {
-    title: 'Gülnur Kalıcı Makyaj',
-    description: 'KALICI MAKYAJA DAİR HER ŞEY',
+    metadataBase: new URL('https://babegpm.com'),
+    title: 'Gülnur Kalıcı Makyaj | Ankara Kaş Kontur, Dipliner, Dudak Kontur',
+    description: 'Ankara’da kaş kontur (gerçek kıl atım tekniği), dipliner, eyeliner, dudak kontur ve ipek kirpik uygulamaları. Randevu için WhatsApp’tan ulaşın.',
+    keywords: ['kalıcı makyaj', 'kaş kontur', 'dipliner', 'eyeliner', 'dudak kontur', 'ipek kirpik', 'Ankara'],
     robots: {
         index: true,
         follow: true,
     },
     openGraph: {
         title: 'Gülnur Kalıcı Makyaj',
-        description: 'KALICI MAKYAJA DAİR HER ŞEY',
+        description: 'Ankara’da kaş kontur, dipliner, eyeliner, dudak kontur ve ipek kirpik uygulamaları.',
         url: 'https://babegpm.com/',
         siteName: 'Gülnur Kalıcı Makyaj',
         locale: 'tr-TR',
@@ -37,8 +39,17 @@ export const metadata = {
 }
 
 const poppins = Poppins({
-    weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900'],
-    subsets: ['latin', 'latin-ext']
+    weight: ['300', '400', '500', '600', '700'],
+    subsets: ['latin', 'latin-ext'],
+    variable: '--font-body',
+    display: 'swap',
+})
+
+const playfair = Playfair_Display({
+    weight: ['500', '600', '700'],
+    subsets: ['latin', 'latin-ext'],
+    variable: '--font-display',
+    display: 'swap',
 })
 
 export default function RootLayout({children}: {
@@ -50,7 +61,6 @@ export default function RootLayout({children}: {
             <meta charSet='UTF-8'/>
             <meta name='viewport' content='width=device-width, initial-scale=1.0'/>
             <meta httpEquiv='X-UA-Compatible' content='ie=edge'/>
-
 
             <link rel='icon' href={Favicon.src}/>
 
@@ -69,18 +79,15 @@ export default function RootLayout({children}: {
             <link rel='apple-touch-icon' sizes='152x152' href={AppleIcon152x152.src}/>
             <link rel='apple-touch-icon' sizes='180x180' href={AppleIcon180x180.src}/>
 
-            <meta name='msapplication-TileColor' content='#ffffff'/>
+            <meta name='msapplication-TileColor' content='#faf6f1'/>
             <meta name='msapplication-TileImage' content={MsIcon144x144.src}/>
-            <meta name='theme-color' content='#ffffff'/>
-
+            <meta name='theme-color' content='#faf6f1'/>
 
         </head>
-        <body className={poppins.className}>
-        <div className="page-wrapper">
-            <Layout>
-                {children}
-            </Layout>
-        </div>
+        <body className={`${poppins.variable} ${playfair.variable}`}>
+        <Layout>
+            {children}
+        </Layout>
         </body>
         </html>
     )
