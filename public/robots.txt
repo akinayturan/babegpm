@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://babegpm.com/sitemap.xml
+Sitemap: https://babegpm.sub.fyi/sitemap.xml

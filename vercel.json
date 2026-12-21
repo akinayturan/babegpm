@@ -1,20 +1,3 @@
 {
-  "version": 2,
-  "redirects": [
-    {
-      "source": "/iseser/",
-      "destination": "https://iseser.com/",
-      "statusCode": 301
-    },
-    {
-      "source": "/ucbad/",
-      "destination": "https://ucbad.com/",
-      "statusCode": 301
-    },
-    {
-      "source": "/ijepem/",
-      "destination": "https://ijepem.com/",
-      "statusCode": 301
-    }
-  ]
+  "version": 2
 }

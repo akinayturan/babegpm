@@ -20,7 +20,7 @@ import AppleIcon180x180 from '@/assets/favi/apple-icon-180x180.png'
 import MsIcon144x144 from '@/assets/favi/ms-icon-144x144.png'
 
 export const metadata = {
-    metadataBase: new URL('https://babegpm.com'),
+    metadataBase: new URL('https://babegpm.sub.fyi'),
     title: 'Gülnur Kalıcı Makyaj | Ankara Kaş Kontur, Dipliner, Dudak Kontur',
     description: 'Ankara’da kaş kontur (gerçek kıl atım tekniği), dipliner, eyeliner, dudak kontur ve ipek kirpik uygulamaları. Randevu için WhatsApp’tan ulaşın.',
     keywords: ['kalıcı makyaj', 'kaş kontur', 'dipliner', 'eyeliner', 'dudak kontur', 'ipek kirpik', 'Ankara'],
@@ -31,7 +31,7 @@ export const metadata = {
     openGraph: {
         title: 'Gülnur Kalıcı Makyaj',
         description: 'Ankara’da kaş kontur, dipliner, eyeliner, dudak kontur ve ipek kirpik uygulamaları.',
-        url: 'https://babegpm.com/',
+        url: 'https://babegpm.sub.fyi/',
         siteName: 'Gülnur Kalıcı Makyaj',
         locale: 'tr-TR',
         type: 'website'
